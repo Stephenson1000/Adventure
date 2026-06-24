@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simon’s Adventures</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f7f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b") center/cover;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 4rem;
+}
+
+header p {
+    font-size: 1.4rem;
+    margin-top: 15px;
+}
+
+nav {
+    background: #0b3d5c;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.about {
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3 {
+    color: #0b3d5c;
+    margin-bottom: 10px;
+}
+
+.blog-post {
+    background: white;
+    margin-bottom: 25px;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.blog-post h2 {
+    color: #0b3d5c;
+}
+
+footer {
+    background: #0b3d5c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+button {
+    background: #0b3d5c;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<h1>Simon’s Adventures</h1>
+<p>Golf • Swimming • Motorcycles • Skiing • Exploring</p>
+</div>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#hobbies">Hobbies</a>
+<a href="#blog">Blog</a>
+</nav>
+
+
+<section id="about" class="about">
+<h2>About Simon</h2>
+<p>
+Welcome to my adventure journal. This is where I share experiences,
+stories and memories from the things I enjoy most — getting outdoors,
+learning new skills and exploring new places.
+</p>
+</section>
+
+
+<section id="hobbies">
+<h2>My Adventures</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>⛳ Golf</h3>
+<p>
+Following my journey on the course — improving my game,
+learning course management and chasing better scores.
+</p>
+</div>
+
+<div class="card">
+<h3>🏊 Swimming</h3>
+<p>
+Keeping active, building endurance and enjoying time in the water.
+</p>
+</div>
+
+<div class="card">
+<h3>🏍 Motorcycles</h3>
+<p>
+Exploring roads, discovering new places and enjoying the freedom
+of two wheels.
+</p>
+</div>
+
+<div class="card">
+<h3>🎿 Skiing</h3>
+<p>
+Mountain adventures, winter landscapes and the thrill of the slopes.
+</p>
+</div>
+
+</div>
+</section>
+
+
+<section id="blog">
+
+<h2>Latest Adventures</h2>
+
+<div class="blog-post">
+<h2>A Day on the Golf Course</h2>
+<p>
+A story about improving my game, making smarter decisions and enjoying
+every round.
+</p>
+</div>
+
+
+<div class="blog-post">
+<h2>Two Wheels, New Roads</h2>
+<p>
+Sharing motorcycle journeys, favourite routes and memorable rides.
+</p>
+</div>
+
+
+<div class="blog-post">
+<h2>Mountain Memories</h2>
+<p>
+Stories from skiing trips, challenges and adventures in the mountains.
+</p>
+</div>
+
+</section>
+
+
+<footer>
+<p>© Simon’s Adventures</p>
+</footer>
+
+</body>
+</html>
